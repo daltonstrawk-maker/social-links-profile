@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: hsl(0, 0%, 8%);
+  display: flex;
+  margin: 0;
+  min-height: 100vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  width: 320px;
+  height: auto;
+  background-color: hsl(0, 0%, 12%);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.card-img {
+  margin-top: 30px;
+  border-radius: 100%;
+  width: 60px;
+}
+
+.card-title {
+  margin-top: 15px;
+
+  font-size: 18px;
+  color: hsl(0, 0%, 100%);
+}
+
+.card-description {
+  margin-top: 5px;
+  font-size: 11px;
+  color: hsl(75, 94%, 57%);
+}
+
+.head-ctnt {
+  margin-top: 18px;
+  padding: 5px;
+  font-size: 12px;
+  color: hsl(0, 0%, 100%);
+  font-weight: 150;
+}
+
+.button-box {
+  width: 250px;
+  padding: 12px;
+  margin-bottom: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.button-box button {
+  width: 100%;
+  padding: 12px;
+
+  background-color: #333333;
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button-box button:hover {
+  background-color: #c4f82a;
+  color: black;
+  transform: scale(1.03);
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+  padding: 15px;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
