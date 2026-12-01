@@ -82,21 +82,31 @@ body {
   font-weight: bold;
 }
 
+/* Normal links */
+.social-links a:link {
+  background-color: #333333;
+  color: white;
+  text-decoration: none;
+}
+
+.social-links a:visited {
+  background-color: #333333;
+  color: grey;
+}
+
+/* Smooth transition */
+.social-links a {
+  transition: all 0.3s ease;
+}
+
+/* Mouse hover */
 .social-links a:hover {
   background-color: #c4f82a;
   color: black;
   transform: scale(1.03);
 }
 
-.social-links a:link {
-  background-color: #333333;
-  color: white;
-}
-
-.social-links a:visited {
-  color: grey;
-}
-
+/* When clicked */
 .social-links a:active {
   background-color: white;
   color: black;
