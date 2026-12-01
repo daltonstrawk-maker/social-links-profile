@@ -82,7 +82,6 @@ body {
   font-weight: bold;
 }
 
-/* Normal links */
 .social-links a:link {
   background-color: #333333;
   color: white;
@@ -94,19 +93,16 @@ body {
   color: grey;
 }
 
-/* Smooth transition */
 .social-links a {
   transition: all 0.3s ease;
 }
 
-/* Mouse hover */
 .social-links a:hover {
   background-color: #c4f82a;
   color: black;
   transform: scale(1.03);
 }
 
-/* When clicked */
 .social-links a:active {
   background-color: white;
   color: black;
