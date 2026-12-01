@@ -88,6 +88,21 @@ body {
   transform: scale(1.03);
 }
 
+.social-links a:link {
+  background-color: #333333;
+  color: white;
+}
+
+.social-links a:visited {
+  color: grey;
+}
+
+.social-links a:active {
+  background-color: white;
+  color: black;
+  transform: scale(0.95);
+}
+
 .attribution {
   font-size: 0.6875rem;
   text-align: center;
