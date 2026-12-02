@@ -1,119 +1,166 @@
+/* =================================
+   1. CSS RESET & GLOBAL STYLES
+================================= */
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+:root {
+  --color-background: hsl(0, 0%, 8%);
+  --color-card: hsl(0, 0%, 12%);
+  --color-button: hsl(0, 0%, 20%);
+  --color-white: hsl(0, 0%, 100%);
+  --color-green: hsl(75, 94%, 57%);
+}
+
 body {
   font-family: "Inter", sans-serif;
-  background-color: hsl(0, 0%, 8%);
-  display: flex;
-  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-white);
   min-height: 100vh;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-
-.card {
-  width: 350px;
-  height: auto;
-  background-color: hsl(0, 0%, 12%);
-  border-radius: 8px;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
 }
 
-.card-header {
+/* =================================
+   2. MAIN PAGE LAYOUT
+================================= */
+
+.main-container {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  padding: 40px 24px;
+}
+
+/* =================================
+   3. PROFILE CARD
+================================= */
+
+.profile-card {
+  width: 100%;
+  max-width: 384px;
+  background-color: var(--color-card);
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* =================================
+   4. PROFILE INFORMATION
+================================= */
+
+.profile-header {
   display: flex;
   flex-direction: column;
   align-items: center;
 }
-.card-img {
-  margin-top: 30px;
-  border-radius: 100%;
-  width: 60px;
+
+.profile-avatar {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 24px;
 }
 
-.card-title {
-  margin-top: 15px;
-
-  font-size: 18px;
-  color: hsl(0, 0%, 100%);
+.profile-name {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 8px;
 }
 
-.card-description {
-  margin-top: 5px;
-  font-size: 11px;
-  color: hsl(75, 94%, 57%);
-}
-
-.head-ctnt {
-  margin-top: 18px;
-  padding: 5px;
+.profile-location {
+  color: var(--color-green);
   font-size: 14px;
-  color: hsl(0, 0%, 100%);
-  font-weight: 150;
+  font-weight: 700;
+  margin-bottom: 24px;
 }
 
-.social-links {
-  width: 90%;
-  display: flex;
-  flex-direction: column;
-  padding: 12px;
+.profile-bio {
+  font-size: 14px;
+  font-weight: 400;
+  margin-bottom: 24px;
+  line-height: 1.5;
 }
 
-.social-links a {
+/* =================================
+   5. SOCIAL NAVIGATION
+================================= */
+
+.social-list {
+  list-style: none;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  background-color: #333333;
-  color: white;
+  gap: 16px;
+}
+
+.social-list a {
+  display: block;
+  width: 100%;
+  background-color: var(--color-button);
+  color: var(--color-white);
   text-decoration: none;
-  padding: 14px;
-  border: none;
-  border-radius: 8px;
-  margin-bottom: 14px;
   font-size: 14px;
   font-weight: 600;
-  font-weight: bold;
+  padding: 14px 16px;
+  border-radius: 8px;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
 }
 
-.social-links a:link {
-  background-color: #333333;
-  color: white;
-  text-decoration: none;
+/* =================================
+   6. INTERACTIVE STATES
+================================= */
+
+.social-list a:hover {
+  background-color: var(--color-green);
+  color: var(--color-background);
+  transform: translateY(-2px);
 }
 
-.social-links a:visited {
-  background-color: #333333;
-  color: grey;
+.social-list a:focus-visible {
+  outline: 2px solid var(--color-green);
+  outline-offset: 4px;
 }
 
-.social-links a {
-  transition: all 0.3s ease;
+.social-list a:active {
+  transform: scale(0.97);
 }
 
-.social-links a:hover {
-  background-color: hsl(75, 94%, 57%) !important;
-  color: black !important;
-  transform: scale(1.03);
-}
-
-.social-links a:active {
-  background-color: white;
-  color: black;
-  transform: scale(0.95);
-}
+/* =================================
+   7. FOOTER
+================================= */
 
 .attribution {
-  font-size: 0.6875rem;
   text-align: center;
+  font-size: 11px;
   padding: 15px;
 }
+
 .attribution a {
-  color: hsl(228, 45%, 44%);
+  color: var(--color-green);
+}
+
+/* =================================
+   8. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 375px) {
+  .profile-card {
+    padding: 24px;
+  }
+
+  .profile-name {
+    font-size: 22px;
+  }
+
+  .profile-bio {
+    font-size: 13px;
+  }
 }
