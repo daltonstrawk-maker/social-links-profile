@@ -114,21 +114,32 @@ body {
     transform 0.3s ease;
 }
 
-/* =================================
-   6. INTERACTIVE STATES
-================================= */
+/* Unvisited links */
+.social-list a:link {
+  background-color: var(--color-button);
+  color: var(--color-white);
+}
 
+/* Previously visited links */
+.social-list a:visited {
+  background-color: var(--color-button);
+  color: var(--color-grey);
+}
+
+/* Mouse hovering over links */
 .social-list a:hover {
   background-color: var(--color-green);
   color: var(--color-background);
   transform: translateY(-2px);
 }
 
+/* Keyboard navigation */
 .social-list a:focus-visible {
   outline: 2px solid var(--color-green);
   outline-offset: 4px;
 }
 
+/* While clicking links */
 .social-list a:active {
   transform: scale(0.97);
 }
